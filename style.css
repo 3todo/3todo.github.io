@@ -1,21 +1,52 @@
 :root {
-    --sidebar-width: 33%;
+    --sidebar-width: 30%;
 }
-
 
 
 body {
     margin: 0 auto;
-    width: 55rem;
+    width: auto;
     min-width: 3vw;
-    margin-top: 3vw;
+    /* margin-top: 3vw; */
 
-    font-size: clamp(1rem, 0.75rem + 0.5vw, 1.25rem);
+    font-size: 1.5rem;
+    /* clamp(1rem, 0.75rem + 0.5vw, 1.25rem) */
     font-family: "Barlow Semi Condensed", "Barlow", "Arial Narrow", Arial, system-ui, sans-serif;
 
-    background-color: #f3f5f7;
+    background-color: #ffffff;
 }
 
+header {
+    width: auto;
+    height: 10%;
+
+    background-color: rgb(225, 238, 255);
+    border: 1px rgb(175, 186, 201) solid;
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+header p {
+    margin: 0;
+    padding: 1rem;
+}
+
+a {
+    color: rgb(0, 0, 0);
+}
+
+.window b {
+    font-size: 2rem;
+}
+
+/* header h1+p {
+    margin: 0;
+    padding: 1rem;
+
+    justify-content: space-between;
+} */
 
 .PortfolioIMG {
     display: block;
@@ -27,7 +58,7 @@ body {
 }
 
 .PortfolioIMG+.PortfolioIMG {
-    margin-top: -4rem;
+    margin-top: -5vw;
 }
 
 .PortfolioIMG:nth-of-type(2) {
@@ -45,34 +76,59 @@ body {
 }
 
 .sidebar {
-    padding-right: 2rem;
+    background-color: rgb(225, 238, 255);
+    /* rgb(225, 238, 255)
+    (208, 255, 255) */
+    /* flex-direction: column;
+    align-items: stretch; */
+    border: 1px rgb(175, 186, 201) solid;
+
+    width: auto;
+    padding: 2rem;
 }
 
 .accolades {
-    background-color: rgb(225, 238, 255);
-    flex-direction: column;
-    align-items: stretch;
-    border: 1px rgb(175, 186, 201) solid;
-
     padding: 2rem;
 }
 
 .Skills p {
     background-color: rgb(187, 199, 214);
     border: 2px solid rgb(154, 164, 177);
-    border-radius: 15px;
+    border-radius: 1rem;
     /* color: white; */
-    padding: 0.3vw 0.4vw;
+    padding: 0.3vw 0.5vw;
     text-align: center;
     text-decoration: none;
     display: inline-block;
-    font-size: 16px;
+    font-size: 1.75rem;
     cursor: pointer;
+    margin-left: 0.5vw;
 }
 
+.Skills .OverAll p {
+    background-color: rgba(133, 255, 111, 0.2);
+}
+
+.Skills .Programs p {
+    background-color: rgba(133, 255, 111, 0.4);
+}
+
+.Skills .Enviorments p {
+    background-color: rgba(133, 255, 111, 0.6);
+}
+
+.Skills .Frameworks p {
+    background-color: rgba(133, 255, 111, 0.8);
+}
+
+.Skills .WorkMethod p {
+    background-color: rgba(133, 255, 111, 1);
+}
+
+/* 
 @media screen and (max-width: 650px) {
     body {
         background-color: rgb(222, 236, 236);
         width: 95vw;
     }
-}
+} */
