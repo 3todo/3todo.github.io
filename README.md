@@ -1,2 +1,4 @@
 # Portfolio-Aaron-Lindahl
-Portfolio / CV
+A portfolio / CV
+
+Yo. gurt
